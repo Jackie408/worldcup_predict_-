@@ -1,0 +1,30 @@
+{
+  "rules": {
+    "away_score_threshold": -6,
+    "draw_warn_threshold": 1,
+    "draw_score_threshold": -5,
+    "home_score_threshold": 2
+  },
+  "probs": {
+    "away": {
+      "HOME_WIN": 0.1,
+      "DRAW": 0.2,
+      "AWAY_WIN": 0.7
+    },
+    "draw": {
+      "HOME_WIN": 0.15,
+      "DRAW": 0.7,
+      "AWAY_WIN": 0.15
+    },
+    "home": {
+      "HOME_WIN": 0.75,
+      "DRAW": 0.2,
+      "AWAY_WIN": 0.05
+    },
+    "default": {
+      "HOME_WIN": 0.6,
+      "DRAW": 0.25,
+      "AWAY_WIN": 0.15
+    }
+  }
+}
